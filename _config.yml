@@ -23,7 +23,7 @@ repository               : "baozijoe/fanzhangpsu.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "https://baozijoe.github.io/fan-zhang.png"
+  avatar           : "fan-zhang.png"
   name             : "Fan Zhang"
   pronouns         : # example: "she/her"  
   bio              : "PhD candidate in Bioinformatics and Genomics"
